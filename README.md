@@ -4,7 +4,7 @@
 
 Assistant Risk Agent is a set of plain-text instruction files that turns an AI agent into a careful, friendly risk engineering colleague. It reviews risk registers, compares contractor risk reports month to month, and checks registers and reports against a Risk Management Plan.
 
-It never changes your risk data without approval.
+It is instructed never to change your risk data without your approval.
 
 > Assistant Risk Agent supports the Risk Engineer. It does not replace the Risk Engineer.
 
@@ -40,6 +40,8 @@ assistant-risk-agent/
 2. Copy `User.example.md` to `User.md` and fill in the `[brackets]` with your own details.
 3. Point your AI agent at the folder. Any agent that reads an `AGENTS.md` file will work, for example Claude, Hermes or another coding agent.
 4. Ask it to do a task, such as *"Review this month's contractor risk report against last month's."*
+
+> **Before you share documents:** unless you run a local model, your AI agent sends what you give it to the AI provider you use. Check your organisation's rules before giving it client, contractor or project documents.
 
 ## 🛡️ Design principles
 
